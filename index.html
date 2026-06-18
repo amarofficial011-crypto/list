@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi Level Menu</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+
+.menu{
+    background:#000;
+    margin-top:20px;
+}
+
+.menu ul{
+    list-style:none;
+}
+
+.menu > ul{
+    display:flex;
+}
+
+.menu ul li{
+    position:relative;
+}
+
+.menu ul li a{
+    display:block;
+    padding:15px 20px;
+    color:#fff;
+    text-decoration:none;
+    white-space:nowrap;
+}
+
+.menu ul li:hover{
+    background:#111;
+}
+
+
+.menu ul li ul{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#000;
+    min-width:140px;
+}
+
+.menu ul li:hover > ul{
+    display:block;
+}
+
+
+.menu ul li ul li ul{
+    top:0;
+    left:100%;
+}
+
+
+.white{
+    background:#f2f2f2 !important;
+}
+
+.white a{
+    color:#000 !important;
+}
+</style>
+
+</head>
+<body>
+
+<nav class="menu">
+    <ul>
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#">WordPress</a></li>
+
+        <li>
+            <a href="#">Web Design +</a>
+
+            <ul>
+                <li><a href="#">Resource</a></li>
+                <li><a href="#">Links</a></li>
+
+                <li>
+                    <a href="#">Tutorials +</a>
+
+                    <ul>
+                        <li><a href="#">HTML/CSS</a></li>
+                        <li><a href="#">JQuery</a></li>
+
+                        <li>
+                            <a href="#">Other +</a>
+
+                            <ul>
+                                <li><a href="#">Stuff</a></li>
+                                <li><a href="#">Things</a></li>
+                                <li class="white"><a href="#">Other Stuff</a></li>
+                            </ul>
+
+                        </li>
+                    </ul>
+
+                </li>
+            </ul>
+
+        </li>
+
+        <li><a href="#">Inspiration</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+</body>
+</html>
